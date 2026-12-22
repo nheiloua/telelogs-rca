@@ -62,7 +62,7 @@ An agent built on a small LLM that calls these feature functions as tools, then 
 
 ## Author
 
-Nawfal Heiloua, final-year BSc in Artificial Intelligence, Universidade da Coruña (Spain). Bilingual French / English. Interested in AI for telecom networks and open to AI roles in Ottawa.
+Nawfal Heiloua, final-year BSc in Artificial Intelligence, Universidade da Coruña (Spain). Bilingual French / English. Interested in AI for telecom networks.
 
 ## License
 
