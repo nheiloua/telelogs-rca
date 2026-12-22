@@ -1,0 +1,10 @@
+# Ne jamais publier les donnees TeleLogs (Huawei demande de ne pas les republier)
+exemple_question.txt
+data/
+
+# Fichiers temporaires de Python
+__pycache__/
+.venv/
+
+# Fichiers crees automatiquement par une extension de VS Code (pas notre code)
+.github/modernize/
